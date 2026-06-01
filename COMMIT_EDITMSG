@@ -1,0 +1,10 @@
+Add institute settings and export functionality, improve attendance marking
+
+Adds a new settings page for institute configuration, implements bulk attendance marking with single API calls, and introduces Excel export for student lists, fee reports, and attendance data.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 2e5f1f67-f273-43f7-b281-22c7a6713ba9
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: e8498769-65db-4305-b8c7-a0275fce27d8
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/61b35feb-acbc-4884-a180-6f80afeefa2f/2e5f1f67-f273-43f7-b281-22c7a6713ba9/pFz6xvN
+Replit-Helium-Checkpoint-Created: true
